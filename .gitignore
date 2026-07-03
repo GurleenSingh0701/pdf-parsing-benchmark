@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+
+# Environment variables / secret files
+.env
+.env.*
+
+# Project data and output folders (ignore content, keep directory structure)
+/input/*
+!/input/.gitkeep
+
+/extracted/marker/*
+!/extracted/marker/.gitkeep
+
+/extracted/docling/*
+!/extracted/docling/.gitkeep
+
+/extracted/images/*
+!/extracted/images/.gitkeep
+
+/reports/*
+!/reports/.gitkeep
+
+# IDE / system settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
